@@ -1,6 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Phone, User } from 'lucide-react';
+import { Mail, Phone } from 'lucide-react';
+
+import yenulImg from '../assets/Yenul.png';
+import chamindiImg from '../assets/chamindi.jpg';
 
 const contacts = [
     {
@@ -8,12 +11,14 @@ const contacts = [
         role: 'LCVP iGT B2B & VD',
         email: 'yenulperera@aiesec.net',
         phone: '+94 77 479 1096',
+        image: yenulImg,
     },
     {
         name: 'Chamindi Kaveesha',
         role: 'LCVP oGTe',
         email: 'chamindikaveesha0709@aiesec.net',
         phone: '+94 77 725 7027',
+        image: chamindiImg,
     }
 ];
 
@@ -37,8 +42,12 @@ const Contact = () => {
                             transition={{ duration: 0.5, delay: index * 0.1 }}
                             className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:shadow-lg hover:border-brand-primary/20 transition-all text-center group"
                         >
-                            <div className="w-16 h-16 mx-auto bg-brand-primary/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-primary/10 transition-colors">
-                                <User className="w-8 h-8 text-brand-primary" />
+                            <div className="w-24 h-24 mx-auto mb-6 rounded-full overflow-hidden border-2 border-brand-primary/10 group-hover:border-brand-primary/30 transition-colors">
+                                <img
+                                    src={contact.image}
+                                    alt={contact.name}
+                                    className="w-full h-full object-cover"
+                                />
                             </div>
 
                             <h4 className="text-xl font-bold text-brand-black mb-1">{contact.name}</h4>
