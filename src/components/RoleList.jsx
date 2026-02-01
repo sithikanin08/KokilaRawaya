@@ -138,12 +138,12 @@ const RoleList = () => {
                                     </div>
 
                                     {/* Apply Button */}
-                                    <div className="pt-4 border-t border-gray-100 flex justify-end">
+                                    <div className="pt-4 border-t border-gray-100 flex justify-center md:justify-end">
                                         <a
                                             href="https://forms.gle/YLaMWLUqisDUEW3W8"
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="inline-flex items-center justify-center px-8 py-4 bg-brand-red text-white font-bold rounded-xl hover:bg-brand-dark transition-all transform active:scale-95 shadow-lg shadow-brand-red/30"
+                                            className="inline-flex items-center justify-center px-8 py-4 bg-brand-red text-white font-bold rounded-xl hover:bg-brand-dark transition-all transform active:scale-95 shadow-lg shadow-brand-red/30 text-center"
                                         >
                                             Apply for {selectedRole.title.split(' ').slice(0, 2).join(' ')}
                                         </a>

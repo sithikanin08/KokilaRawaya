@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Calendar, CheckCircle } from 'lucide-react';
 
 const events = [
-    { date: '1st Feb', title: 'Application Opening', status: 'completed' },
+    { date: '2nd Feb', title: 'Application Opening', status: 'completed' },
     { date: '5th Feb', title: 'OCP Deadline', status: 'active' },
     { date: '10th Feb', title: 'OCP Announcement', status: 'upcoming' },
     { date: '14th Feb', title: 'OCVP Deadline', status: 'upcoming' },
@@ -43,8 +43,8 @@ const Timeline = () => {
 
                                 {/* Icon Circle */}
                                 <div className={`w-12 h-12 rounded-full flex items-center justify-center mb-4 transition-all duration-300 z-10 border-4 border-white ${event.status === 'completed' ? 'bg-brand-primary text-white shadow-lg shadow-brand-primary/30' :
-                                        event.status === 'active' ? 'bg-white border-brand-primary text-brand-primary shadow-lg scale-110' :
-                                            'bg-gray-100 text-gray-400'
+                                    event.status === 'active' ? 'bg-white border-brand-primary text-brand-primary shadow-lg scale-110' :
+                                        'bg-gray-100 text-gray-400'
                                     }`}>
                                     {event.status === 'completed' ? <CheckCircle className="w-6 h-6" /> : <Calendar className="w-5 h-5" />}
                                 </div>

@@ -42,7 +42,7 @@ const Contact = () => {
                             transition={{ duration: 0.5, delay: index * 0.1 }}
                             className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:shadow-lg hover:border-brand-primary/20 transition-all text-center group"
                         >
-                            <div className="w-24 h-24 mx-auto mb-6 rounded-full overflow-hidden border-2 border-brand-primary/10 group-hover:border-brand-primary/30 transition-colors">
+                            <div className="w-40 h-40 mx-auto mb-6 rounded-full overflow-hidden border-2 border-brand-primary/10 group-hover:border-brand-primary/30 transition-colors">
                                 <img
                                     src={contact.image}
                                     alt={contact.name}

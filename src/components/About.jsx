@@ -36,7 +36,7 @@ const About = () => {
                         transition={{ duration: 0.6, delay: 0.2 }}
                         className="text-lg text-gray-600 leading-relaxed"
                     >
-                        <span className="font-semibold text-brand-dark">Kokila Rawaya</span> is a signature cultural initiative by AIESEC in SLIIT, designed to celebrate the spirit of the Sinhala & Tamil New Year. Beyond the festivities, it is a platform for young leaders to develop their potential, fostering teamwork, logistical mastery, and community impact. By joining the Organizing Committee, you aren't just planning an event—you're crafting an experience that honors our heritage while building your future.
+                        <span className="font-semibold text-brand-dark">Kokila Rawaya</span> is a signature cultural initiative by AIESEC in SLIIT, designed to celebrate the spirit of the Sinhala & Tamil New Year. Beyond the festivities, it is a platform for young leaders to develop their potential, fostering teamwork, logistical mastery, and community impact. By joining the Organizing Committee, you aren't just planning an event, you're crafting an experience that honors our heritage while building your future.
                     </motion.p>
                 </div>
 
@@ -44,7 +44,7 @@ const About = () => {
                     {[
                         { title: "Cultural Heritage", desc: "Showcasing the vibrancy of Sinhala & Tamil traditions through immersive experiences." },
                         { title: "Leadership", desc: "A practical environment to hone your management, negotiation, and teamwork skills." },
-                        { title: "Community Impact", desc: "Creating a shared space for connection and celebration within the university community." }
+                        { title: "Community Impact", desc: "Creating a shared space for connection and celebration within the AIESEC in SLIIT community." }
                     ].map((item, index) => (
                         <motion.div
                             key={index}

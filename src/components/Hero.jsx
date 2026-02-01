@@ -5,9 +5,16 @@ import { ArrowRight } from 'lucide-react';
 import logoGold from '../assets/goldlogo2.png';
 
 const carouselImages = [
-    '/carousel-1.png',
-    '/carousel-2.png',
-    '/carousel-3.png'
+    '/kr1.jpeg',
+    '/kr2.jpeg',
+    '/kr3.jpeg',
+    '/kr4.jpeg',
+    '/kr5.jpeg',
+    '/kr6.jpeg',
+    '/kr7.jpeg',
+    '/kr8.jpeg',
+    '/kr9.jpeg',
+    '/kr10.jpeg'
 ];
 
 const Hero = () => {
@@ -25,30 +32,21 @@ const Hero = () => {
     };
 
     return (
-        <section className="relative w-full h-screen min-h-[600px] bg-brand-primary overflow-hidden text-white">
-            {/* Background Gradient & Texture */}
-            <div className="absolute inset-0 bg-gradient-to-br from-brand-dark via-brand-primary to-brand-primary"></div>
+        <section className="relative w-full h-screen min-h-[600px] flex flex-col md:flex-row bg-[#590d0d] overflow-hidden text-white">
 
-            {/* Decorative Traditional Motifs (CSS approximations) */}
-            <div className="absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none">
-                <div className="absolute -top-24 -left-24 w-96 h-96 rounded-full border-[20px] border-white/10 blur-sm"></div>
-                <div className="absolute top-1/4 right-0 w-64 h-64 rounded-full bg-brand-red blur-[100px] opacity-40"></div>
-                <div className="absolute bottom-0 left-1/3 w-full h-1/2 bg-gradient-to-t from-black/40 to-transparent"></div>
-                {/* Subtle pattern overlay */}
-                <div className="absolute inset-0" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(255,255,255,0.1) 1px, transparent 0)', backgroundSize: '40px 40px' }}></div>
-            </div>
+            {/* Left Column: Text & Logo */}
+            <div className="w-full md:w-1/2 h-full flex items-center justify-center relative z-20 px-6 md:px-16 pt-20 md:pt-0">
+                {/* Background Texture for Left Side */}
+                <div className="absolute inset-0 bg-gradient-to-br from-[#4a0404] to-[#6b1010] z-0"></div>
 
-            <div className="container mx-auto px-6 h-full relative z-10 flex flex-col md:flex-row items-center justify-between gap-12 pt-20 md:pt-0">
-
-                {/* Left Column: Text & Logo */}
-                <div className="w-full md:w-1/2 flex flex-col items-center md:items-start text-center md:text-left z-20">
+                <div className="relative z-10 flex flex-col items-center md:items-start text-center md:text-left max-w-lg">
                     <motion.span
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.6 }}
-                        className="inline-block py-1 px-3 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-sm font-medium tracking-wider mb-6"
+                        className="inline-block py-1.5 px-4 rounded-full bg-white/5 backdrop-blur-sm border border-white/10 text-xs md:text-sm font-medium tracking-widest uppercase mb-8 text-white/80"
                     >
-                        AIESEC IN SLIIT PRESENTS
+                        AIESEC in SLIIT Presents
                     </motion.span>
 
                     <motion.img
@@ -57,14 +55,14 @@ const Hero = () => {
                         initial={{ opacity: 0, scale: 0.9 }}
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.8, delay: 0.2 }}
-                        className="h-40 md:h-56 lg:h-64 mb-8 drop-shadow-2xl object-contain self-center md:self-start"
+                        className="w-64 md:w-80 lg:w-96 mb-8 drop-shadow-2xl object-contain"
                     />
 
                     <motion.p
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.4 }}
-                        className="text-lg md:text-xl text-white/90 mb-10 leading-relaxed max-w-lg"
+                        className="text-base md:text-lg text-white/80 mb-10 leading-relaxed font-light"
                     >
                         A celebration of culture, leadership, and unity. Join us in bringing the Sinhala & Tamil New Year to life.
                     </motion.p>
@@ -76,45 +74,43 @@ const Hero = () => {
                     >
                         <button
                             onClick={scrollToRoles}
-                            className="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-brand-dark bg-white rounded-full overflow-hidden transition-transform hover:scale-105 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-brand-red"
+                            className="group relative inline-flex items-center justify-center px-8 py-3.5 text-base font-bold text-[#4a0404] bg-white rounded-full overflow-hidden transition-all hover:bg-gray-100 hover:scale-105 focus:outline-none shadow-lg hover:shadow-xl"
                         >
-                            <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-gray-100 to-white opacity-0 group-hover:opacity-100 transition-opacity"></span>
                             <span className="relative flex items-center gap-2">
-                                Apply for OC <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                                Apply for OC <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                             </span>
                         </button>
                     </motion.div>
                 </div>
+            </div>
 
-                {/* Right Column: Carousel */}
-                <div className="w-full md:w-1/2 h-[400px] md:h-[500px] relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white/10 backdrop-blur-sm">
-                    <AnimatePresence mode='wait'>
-                        <motion.img
-                            key={currentImage}
-                            src={carouselImages[currentImage]}
-                            initial={{ opacity: 0, scale: 1.1 }}
-                            animate={{ opacity: 1, scale: 1 }}
-                            exit={{ opacity: 0 }}
-                            transition={{ duration: 1 }}
-                            className="absolute inset-0 w-full h-full object-cover"
-                            alt="Cultural Celebration"
-                        />
-                    </AnimatePresence>
+            {/* Right Column: Carousel */}
+            <div className="w-full md:w-1/2 h-[50vh] md:h-full relative overflow-hidden bg-black/20">
+                <AnimatePresence mode='wait'>
+                    <motion.img
+                        key={currentImage}
+                        src={carouselImages[currentImage]}
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={{ opacity: 0 }}
+                        transition={{ duration: 1.5 }}
+                        className="absolute inset-0 w-full h-full object-cover"
+                        alt="Cultural Celebration"
+                    />
+                </AnimatePresence>
 
-                    {/* Carousel Overlay Gradient */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-brand-black/40 to-transparent pointer-events-none"></div>
-                </div>
-
+                {/* Gradient Overlay for Text Readability on Mobile if needed, or visual continuity */}
+                <div className="absolute inset-0 bg-gradient-to-l from-transparent to-[#4a0404]/50 pointer-events-none md:via-transparent"></div>
             </div>
 
             {/* Scroll Indicator */}
             <motion.div
                 animate={{ y: [0, 10, 0] }}
                 transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute bottom-6 left-1/2 transform -translate-x-1/2 opacity-70 hidden md:block"
+                className="absolute bottom-8 left-1/4 transform -translate-x-1/2 opacity-50 hidden md:block z-30"
             >
-                <div className="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center p-1">
-                    <div className="w-1.5 h-1.5 bg-white rounded-full"></div>
+                <div className="w-5 h-9 border-2 border-white/30 rounded-full flex justify-center p-1">
+                    <div className="w-1 h-1 bg-white rounded-full"></div>
                 </div>
             </motion.div>
         </section>
